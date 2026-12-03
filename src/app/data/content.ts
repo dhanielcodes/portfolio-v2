@@ -34,6 +34,7 @@ export const tickerNames = [
   "HopePSB",
   "Payloft",
   "Whitecrust",
+  "XnettPay",
   "Alpharithminv",
   "Digitslaw",
   "Recital",
@@ -66,6 +67,14 @@ export const featured: Featured[] = [
     stack: "React · Next.js · Fintech",
     link: "https://ibanking.whitecrustfinance.com/",
     site: "ibanking.whitecrustfinance.com",
+  },
+  {
+    title: "XnettPay Merchant",
+    role: "Built end to end",
+    desc: "The merchant portal for XnettPay, plus the admin panel behind it. I built both: architecture, UI, API integration and release to production.",
+    stack: "Fintech · Payments · Admin panel",
+    link: "https://merchant.xnettpay.com/",
+    site: "merchant.xnettpay.com",
   },
   {
     title: "Payloft",

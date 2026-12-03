@@ -148,7 +148,7 @@ export default function Home() {
       <section id="work" className="section">
         <div className="section-head sr">
           <h2>Selected work</h2>
-          <span className="mono">06 projects I led or built end to end</span>
+          <span className="mono">{String(featured.length).padStart(2, "0")} projects I led or built end to end</span>
         </div>
         <div className="hair hair-strong sr-rule" />
         {featured.map((w, i) => (
